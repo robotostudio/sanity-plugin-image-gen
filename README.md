@@ -1,6 +1,6 @@
 # Sanity Plugin Image Gen
 
-An image generation plugin for Sanity Studio v3, that allows AI image creation directly within Sanity Studio. Built with TypeScript for granular control using custom API routes inside of your application.
+An image generation plugin for Sanity Studio v6 and v7, that allows AI image creation directly within Sanity Studio. Built with TypeScript for granular control using custom API routes inside of your application.
 
 ## Features
 
@@ -239,9 +239,9 @@ export async function POST(request: Request) {
 
 ## Technical Requirements
 
-- Node.js >= 18
-- Sanity Studio v3
-- React >= 18
+- Node.js >= 22.12
+- Sanity Studio v6 (6.27 or later) or v7
+- React >= 19.2.2
 - TypeScript (recommended)
 
 ## Development
